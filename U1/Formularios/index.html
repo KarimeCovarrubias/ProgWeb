@@ -3,47 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Formulario</title>
 </head>
 <body>
     <form action="#" method="post">
-        <h3>Texto</h3>
-        <label for="nombre">Nombre:</label>
-        <input 
-            type="text"
-            id="nombre"
-            name="nombre"
-            value=""
-            size="20"
-            maxlength="100"
-            placeholder="Nombre"
-        >
+        <fieldset>
+            <legend>Datos personales</legend>
 
-        <h3>Radio</h3>
-        <h5>Color favorito:</h5>
-        <input id="azul" type="radio" name="color" value="azul" checked>
-        <label for="azul">Azul</label>
-        <input id="verde" type="radio" name="color" value="verde">
-        <label for="verde">Verde</label>
-        <input id="rojo" type="radio" name="color" value="rojo">
-        <label for="rojo">Rojo</label>
+            <h3>Texto</h3>
+            <label for="nombre">Nombre:</label>
+            <input 
+                type="text"
+                id="nombre"
+                name="nombre"
+                value=""
+                size="20"
+                maxlength="100"
+                placeholder="Nombre"
+            >
 
-        <h3>Select</h3>
-        <label for="frutas">Frutas</label>
-        <select name="fruta" id="frutas">
-            <option value="fresa">Fresa</option>
-            <option value="uva">Uva</option>
-            <option value="manzana">Manzana</option>
-        </select>
-        
-        <h3>Textarea</h3>
-        <textarea 
-            name="mensaje"
-            id="msj"
-            rows="10"
-            cols="30"
-        > 
-        </textarea>
+            <h3>Radio</h3>
+            <h5>Color favorito:</h5>
+            <input id="azul" type="radio" name="color" value="azul" checked>
+            <label for="azul">Azul</label>
+            <input id="verde" type="radio" name="color" value="verde">
+            <label for="verde">Verde</label>
+            <input id="rojo" type="radio" name="color" value="rojo">
+            <label for="rojo">Rojo</label>
+
+            <h3>Select</h3>
+            <label for="frutas">Frutas</label>
+            <select name="fruta" id="frutas">
+                <optgroup label="Principales">
+                    <option value="fresa">Fresa</option>
+                    <option value="uva">Uva</option>
+                </optgroup>
+                    <optgroup label="Otras">
+                    <option value="manzana">Manzana</option>
+                </optgroup>
+            </select>
+            
+            <h3>Textarea</h3>
+            <textarea 
+                name="mensaje"
+                id="msj"
+                rows="10"
+                cols="30"
+                style="resize: none"
+            > 
+            </textarea>
+        </fieldset>
 
         <h3>Datalist</h3>
         <label for="">Buscador</label>
@@ -58,14 +67,60 @@
         <h3>password</h3>
         <label>Contraseña</label>
         <input type="password" name="pass" id="" required>
-        <br>
-        <input type="submit" value="Guardar">
 
         <h3>Checkbox</h3>
         <input  id="auto" type="checkbox" name="vehiculo1" value="auto">
         <label for="auto">Tengo un auto</label>
         <input  id="moto" type="checkbox" name="vehiculo2" value="moto">
         <label for="moto">Tengo una moto</label>
+
+        <h3>Color</h3>
+        <label for="color">Color</label>
+        <input type="color" name="color" id="color">
+
+        <h3>Fecha</h3>
+        <label>Fecha:</label>
+        <input type="date" min="2000-01-01">
+
+        <h3>Datetime</h3>
+        <label>Datetime:</label>
+        <input type="datetime-local" >
+
+        <h3>email</h3>
+        <input type="email" name="email" autocomplete="on">
+
+        <h3>number</h3>
+        <input type="number" name="cantidad" min="1" max="10" step="3">
+
+        <h3>range</h3>
+        <input type="range" min="0" max="100" step="10">
+
+        <h3>search</h3>
+        <input type="search" name="busqueda">
+
+        <h3>time</h3>
+        <input type="time" name="tiempo">
+
+        <h3>url</h3>
+        <input type="url" name="url">
+
+        <h3>week</h3>
+        <input type="week" name="semana">
+
+        <h3>file</h3>
+        <input type="file" name="archivo" multiple>
+
+        <hr>
+        <input type="submit" value="Guardar">
+        <br>
+        <input type="button" value="input type button">
+        <br>
+        <button type="submit">Button type submit</button>
+        <br>
+        <button type="button">Button</button>
+        <br>
+        <input type="reset" value="Restablecer">
+        <br><br><br><br><br><br><br><br><br><br><br><br>
     </form>
 </body>
 </html>
