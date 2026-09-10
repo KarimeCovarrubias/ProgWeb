@@ -1,0 +1,60 @@
+/*
+Especificidad: Establece cómo de específico
+es un selector para saber qué estilo apicar.
+Hay preferencias de qué estilo se va a estar aplicando.
+*/
+
+/*  Etiquetas y pseudoelementos -> 001
+    Clases, pseudoclases y atributos -> 010
+    IDs -> 100
+    Estilos en línea -> 1000
+    !important -> Le gana a todo
+*/
+
+/* !important -> especificidad -> cascada */
+
+/*
+h1#title {
+    background-color: orange;
+}
+
+h1 {
+    background-color: red;
+}
+
+.title {
+    background-color: green;
+}
+
+#title {
+    background-color: blue;
+}
+
+h1 span {
+    color: white;
+}
+
+h1 {
+    background-color: purple !important;
+}
+*/
+
+h1.title {
+    background-color: purple;
+}
+
+p {
+    color: blue;
+}
+
+a {
+    color: inherit;
+}
+
+h1 {
+    color: lightblue;
+}
+
+span {
+    color: initial;
+}
