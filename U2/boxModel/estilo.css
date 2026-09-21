@@ -1,0 +1,46 @@
+h1 {
+    background-color: aqua;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    margin: 20px 30px 50px, 15px;
+
+    /*margin: 20px     Todos los lados*/
+
+    /*        Arriba-abajo  Derecha-izquierda*/
+    /*margin: 20px          30 px*/
+
+    /*        Arriba  Derecha   Abajo*/
+    /*margin: 20px    30 px     50px */
+
+    /*        Arriba  Derecha   Abajo   Izquierda*/
+    /*margin: 20px    30 px     50px    15px   */
+
+    /*      Derecha      */
+    /*margin-right: 40px;*/
+
+    vertical-align: top;
+}
+
+h2 {
+    background-color: orange;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+}
+
+span {
+    background-color: blueviolet;
+    height: 70%;
+    display: block;
+    padding: 30px 20px 10px 35px;
+    border: 10px solid black;
+    border-width: 5px;
+    border-style: dotted;
+    border-color: blanchedalmond;
+    border-right: none;
+    border-left-width: 30px;
+    border-top-style: solid;
+    border-top-color: black;
+}
+

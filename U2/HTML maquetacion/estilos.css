@@ -1,0 +1,69 @@
+/*
+Pseudoclases
+
+CHILD -
+    :first-child -> primer hijo
+    :last-child -> Último hjo
+    :nth-child(n) -> Selecciona al hijo n
+    :nth-last-child(n) -> Selecciona al hijo n contando desde el último
+    :only-child -> Selecciona al hijo único
+
+    - Valores:
+    odd -> impares
+    even -> pares
+    números enteros -> 1, 2, 3,...
+    ecuaciones 1n, 2n, 3n, ...
+
+    -type:
+    :first-of-type
+    :last-of-type
+    :nth-of-type
+    :only-of-type
+*/
+
+p {
+    background-color: lightcoral;
+    padding: 3px;
+}
+
+p:first-child {
+    background-color: aquamarine;
+}
+
+p:last-child {
+    background-color: blue;
+}
+
+p:empty {
+    background-color: red;
+}
+
+p:nth-child(4) {
+    background-color: chartreuse;
+}
+
+p:nth-child(odd) { /*Impares*/
+    background-color: red;
+}
+
+p:nth-child(even) { /*Pares*/
+    background-color: blue;
+}
+
+p:nth-child(4n) {
+    background-color: green;
+}
+
+p:nth-last-child(4) {
+    background-color: brown;
+}
+
+/*Tipos*/
+
+p:nth-child(1) { /*El <p> es el primer d esu padre?*/
+    background-color: darkcyan;
+}
+
+p:nth-of-type(1) { /*¿Cuál es el primero elemento?*/
+    background-color: yellow;
+}
