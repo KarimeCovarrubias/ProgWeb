@@ -10,74 +10,203 @@
     --blanco: #ffffff;
 }
 
+/*-----------------------------------------------------*/
+* {
+    margin: 0;
+}
+
+body {
+    margin: 0;
+}
+
+/*-----------------------------------------------------*/
+
 .encabezado {
     background-color: var(--verde);
     color: white;
     text-align: center;
-        font-family:'Trebuchet MS';
+    font-family:'Trebuchet MS';
 }
 
 .encabezado h1 {
+    margin-top: 0;
     margin-bottom: 0;
 }
 
 .encabezado p {
     margin-top: 0px;
     padding-bottom: 15px;
-    font-size: 10px;
+    font-size: 13px;
 }
 
-
+/*-----------------------------------------------------*/
 
 .bienvenida {
+    display: block;
     background-color: var(--verde-claro);
     font-family:'Trebuchet MS';
-    margin-bottom: 55px;
+    margin-bottom: 40px;
+    color: var(--texto);
+}
+
+.cont-bienvenida {
+    display: block;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 40px;
+}
+
+.txt-bienvenida {
+    display: inline-block;
+    width: 46%;
+    vertical-align: top;
 }
 
 .bienvenida h2 {
-    font-size: 30px;
+    font-size: 40px;
     font-weight: bold;
-    margin-top: 0px;
-    margin-bottom: 0px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-top: 20px;
 }
 
 .idea {
     font-size: 15px;
     font-family: monospace;
-    color: var(--verde);
     font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+    padding-top: 10%;
 }
 
 .txt {
-
+    display: inline-block;
+    vertical-align: top;
+    padding-bottom: 20px;
 }
 
 .imagen {
-    display: block;
+    display: inline-block;
+    width: 46%;
+    vertical-align: top;
+    margin-right: 4%;
+}
+
+.imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
 }
 
 .btn {
+    display: inline-block;
     border: none;
-    border-radius: 5px;
+    border-radius: 7px;
     padding: 10px 20px;
     background-color: var(--verde);
     color: white;
     text-align: center;
     text-decoration: none;
-    display: inline;
 }
 
 .btn:hover {
     background-color: darkslategray;
 }
 
+/*-----------------------------------------------------*/
 
+.servicios {
+    display: block;
+    color: var(--texto);
+    font-weight: bold;
+    margin-left: 5%;
+}
+
+.servicios p {
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.servicios h3 {
+    margin-top: 0;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    font-family: 'Trebuchet MS';
+    font-size: 26px;
+}
+
+/*-----------------------------------------------------*/
+
+.tarjetas {
+    display: block;
+    font-family: 'Arial';
+    color: var(--texto);
+    font-size: 0;
+    padding-bottom: 0 40px 60px 40px;
+    margin-bottom: 3%;
+}
+
+.tarjetas h4 {
+    font-size: 20px;
+    padding-top: 5px;
+    margin-bottom: 20px;
+}
+
+.tarjetas p {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-verde, .tarjeta-morada, .tarjeta-naranja {
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    margin-left: 7%;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.circulo-verde, .circulo-morado, .circulo-naranja {
+    display: block;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.circulo-verde {
+    background-color: var(--verde);
+}
+
+.circulo-morado {
+    background-color: var(--morado);
+}
+
+.circulo-naranja {
+    background-color: var(--naranja);
+}
+
+.tarjeta-verde {
+    background-color: var(--verde-claro);
+}
+
+.tarjeta-morada {
+    background-color: var(--morado-claro);
+}
+
+.tarjeta-naranja {
+    background-color: var(--naranja-claro);
+}
+
+/*-----------------------------------------------------*/
 
 footer {
     background-color: var(--verde);
     color: white;
-    font-weight: bold;
     padding: 20px;
     text-align: center;
+    font-family: 'Arial';
+    font-size: 15px;
 }
