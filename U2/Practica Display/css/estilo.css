@@ -1,0 +1,171 @@
+* {
+    font-family: Arial;
+}
+
+/*-------------------------------------------------*/
+
+.header1 {
+    background-color: #2171b5;
+    color: white;
+    font-weight: bold;
+    padding: 15px 40px;
+    overflow: hidden;
+}
+
+.disp {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 20px;
+}
+
+.links {
+    float: right;
+}
+
+.links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 15px;
+    line-height: 20px;
+}
+
+/*-------------------------------------------------*/
+
+.bienvenida {
+    background-color:#dde9f7;
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.bienvenida h1 {
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.bienvenida p {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.comenzar {
+    background-color:#2171b5;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    padding: 12px 28px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: white;
+    font-weight: bold;
+}
+
+.comenzar:hover {
+    background-color:blue;
+}
+
+
+.displays {
+    text-align: center;
+    padding: 35px 15px;
+    /*#dde9f7*/
+}
+
+.displays button {
+    color: #75975e;
+    padding: 7px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+.displays button:hover {
+    background-color:rgb(201, 247, 183);
+}
+
+.block1 {
+    background-color: aquamarine;
+    display: block;
+    border-radius: 6px;
+    padding: 32px 24px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.block1 h2 {
+    font-size: 24px;
+    margin-bottom: 14px;
+    display: block;
+}
+
+.block1 p {
+    font-size: 16px;
+    margin-bottom: 14px;
+    display: block;
+    line-height: 1.5;
+}
+
+.inline1 {
+    background-color: aquamarine;
+    display: inline;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.inline1 h2 {
+    font-size: 24px;
+    margin-bottom: 14px;
+    display: block;
+}
+
+.inline1 p {
+    font-size: 16px;
+    margin-bottom: 14px;
+    display: block;
+    line-height: 1.5;
+}
+
+.inlineBlock {
+    display: inline-block;
+    vertical-align: top;
+    background-color: aquamarine;
+    border-radius: 6px;
+    text-align: center;
+    width: 300px;
+    padding: 32px 24px;
+    margin: 0 12px 24px;
+}
+
+.inlineBlock h2 {
+    font-size: 24px;
+    margin-bottom: 14px;
+    display: block;
+}
+
+.inlineBlock p {
+    font-size: 16px;
+    margin-bottom: 14px;
+    display: block;
+    line-height: 1.5;
+}
+
+/*-------------------------------------------------*/
+
+.imagen {
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+/*-------------------------------------------------*/
+
+footer {
+    text-align: center;
+    background-color: #2171b5;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+}

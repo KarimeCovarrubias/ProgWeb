@@ -1,0 +1,102 @@
+:root {
+    --color-principal: #2171b5;
+    --color-secundario: #deebf7;
+    --color-verde: #75975e;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    display: inline-block;
+    width: 50%;
+    margin: 0;
+    font-size: 24px;
+}
+
+nav {
+    display: inline-block;
+    width: 49%;
+    text-align: right;
+    vertical-align: middle;
+}
+
+nav ul {
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.seccion1 {
+    background-color: var(--color-secundario);
+    text-align: center;
+    padding: 50px;
+}
+
+.seccion1 button {
+    background-color: var(--color-principal);
+    border: none;
+    border-radius: 3px;
+    padding: 8px 15px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.seccion1 button:hover {
+    background-color: royalblue;
+}
+
+.tarjetas {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.tarjeta {
+    background-color: powderblue;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    display: inline-block;
+    width: 25%;
+    margin: 0 10px;
+}
+
+.tarjeta a {
+    color: var(--color-verde);
+    border: 1px solid;
+    text-decoration: none;
+    padding: 3px 6px;
+}
+
+.imagendesc {
+    text-align: center;
+}
+
+.imagendesc img {
+    width: 40%;
+}
+
+.imagendesc span {
+    display: block;
+    font-style: italic;
+    padding-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    background-color: var(--color-principal);
+    padding: 20px;
+}

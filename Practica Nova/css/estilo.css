@@ -1,0 +1,83 @@
+:root {
+    --verde: #526b63;
+    --verde-claro: #edf3ee;
+    --morado: #7666a8;
+    --morado-claro: #f1eef8;
+    --naranja: #d9965b;
+    --naranja-claro: #faf0e5;
+    --crema: #faf9f5;
+    --texto: #1f3032;
+    --blanco: #ffffff;
+}
+
+.encabezado {
+    background-color: var(--verde);
+    color: white;
+    text-align: center;
+        font-family:'Trebuchet MS';
+}
+
+.encabezado h1 {
+    margin-bottom: 0;
+}
+
+.encabezado p {
+    margin-top: 0px;
+    padding-bottom: 15px;
+    font-size: 10px;
+}
+
+
+
+.bienvenida {
+    background-color: var(--verde-claro);
+    font-family:'Trebuchet MS';
+    margin-bottom: 55px;
+}
+
+.bienvenida h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.idea {
+    font-size: 15px;
+    font-family: monospace;
+    color: var(--verde);
+    font-weight: bold;
+}
+
+.txt {
+
+}
+
+.imagen {
+    display: block;
+}
+
+.btn {
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    background-color: var(--verde);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    display: inline;
+}
+
+.btn:hover {
+    background-color: darkslategray;
+}
+
+
+
+footer {
+    background-color: var(--verde);
+    color: white;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+}
