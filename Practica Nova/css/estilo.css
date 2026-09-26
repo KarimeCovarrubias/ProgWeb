@@ -23,7 +23,7 @@ body {
 
 .encabezado {
     background-color: var(--verde);
-    color: white;
+    color: var(--blanco);
     text-align: center;
     font-family:'Trebuchet MS';
 }
@@ -104,7 +104,7 @@ body {
     border-radius: 7px;
     padding: 10px 20px;
     background-color: var(--verde);
-    color: white;
+    color: var(--blanco);
     text-align: center;
     text-decoration: none;
 }
@@ -204,9 +204,10 @@ body {
 
 footer {
     background-color: var(--verde);
-    color: white;
+    color: var(--blanco);
     padding: 20px;
     text-align: center;
     font-family: 'Arial';
     font-size: 15px;
+    font-weight: bold;
 }
