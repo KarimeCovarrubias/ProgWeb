@@ -1,0 +1,53 @@
+:root {
+    --azul-claro: #b0c4de;
+    --azul-fuerte: #01012e;
+    --gris-texto: #696969;
+    --azul-claro-txt:
+}
+
+body {
+    margin: 0;
+}
+
+.bienvenido {
+    background-color: var(--azul-claro);
+    padding: 40px 30px 40px 40px;
+    color: var(--azul-fuerte);
+}
+
+.bienvenido h1 {
+    font-size: 50px;
+}
+
+.bienvenido p {
+    font-size: 18px;
+    color:darkslateblue;
+}
+
+/*-------------------------------------------------*/
+
+.consejos {
+    padding-left: 40px;
+    padding-top: 30px;
+}
+
+.consejos p {
+    font-family: monospace;
+    padding-bottom: 0;
+    letter-spacing: 1px;
+    color: var(--gris-texto);
+    font-weight: bold;
+}
+
+.consejos h2 {
+    padding-top: 0px;
+    margin-top: 0;
+    color: var(--azul-fuerte);
+    font-size: 30px;
+}
+
+/*-------------------------------------------------*/
+
+.tarjetas {
+    padding-left: 80px;
+}

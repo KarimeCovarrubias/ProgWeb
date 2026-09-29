@@ -1,0 +1,115 @@
+.contenedor1, .contenedor2, .contenedor3 {
+    width: 100px;
+    height: 100px;
+    border: 3px solid;
+    text-align: center;
+}
+
+body {
+    margin: 0 auto;
+    /*margin: 50px auto 0;  PARA FIXED*/
+}
+
+.contenedor1 {
+    background-color: palevioletred;
+}
+
+/*RELATIVE*/
+.contenedor2 {
+    background-color: blueviolet;
+    position: absolute;
+    top: 0;
+    right: 0;
+    /*
+    right: 100px;
+    left: 50px;
+    top: 50px;
+    bottom: 100px;
+    z-index: 100;
+    */
+}
+
+.contenedor3 {
+    background-color: cadetblue;
+    /*position: relative;*/
+}
+
+.cont {
+    position: relative;
+    border: 2px solid;
+}
+
+.contenedor {
+    width: 300px;
+    height: 300px;
+    border: 5px solid;
+    margin-top: 20px;
+    position: relative;
+}
+
+[class^="caja"] {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+}
+
+.caja1 {
+    background-color: blueviolet;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.caja2 {
+    background-color: aqua;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.caja3 {
+    background-color: blue;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.caja4 {
+    background-color: brown;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.caja5 {
+    background-color: chartreuse;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    right: 0;
+    margin: auto;
+}
+
+
+/*Fixed y Sticky*/
+.menu {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    /*
+    position: fixed;
+    width: 100%;
+    top: 0;
+    */
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.banner {
+    width: 100%;
+    background-color: blueviolet;
+    height: 100px;
+    color: white;
+}
