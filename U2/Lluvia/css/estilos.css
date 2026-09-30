@@ -1,53 +1,158 @@
 :root {
-    --azul-claro: #b0c4de;
-    --azul-fuerte: #01012e;
-    --gris-texto: #696969;
-    --azul-claro-txt:
+    --azul-hogar: #e3effd;
+    --morado-hogar: #6e64ac;
+    --verde-salud-claro: #edf7f4;
+    --verde-salud: #4e9b88;
+    --morado-transito-claro: #eff2fe;
+    --morado-transito: #5752ad;
+    --texto: #041846;
+    --texto-gris: #364b70;
+    --azul-enlace: #306eb5;
 }
 
 body {
     margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
 }
 
+p {
+    line-height: 1.5;
+}
+
+/*-------------------------------------------------*/
+
+.lluvia {
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    padding: 20px 20px 20px 60px;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--texto);
+    z-index: 999;
+}
+
+/*-------------------------------------------------*/
+
 .bienvenido {
-    background-color: var(--azul-claro);
-    padding: 40px 30px 40px 40px;
-    color: var(--azul-fuerte);
+    background-color: var(--azul-hogar);
+    padding: 60px 60px 40px 60px;
 }
 
 .bienvenido h1 {
+    padding-top: 30px;
     font-size: 50px;
 }
 
 .bienvenido p {
-    font-size: 18px;
-    color:darkslateblue;
+    font-size: 19px;
+    color: var(--texto-gris);
+    padding: 0;
 }
 
 /*-------------------------------------------------*/
 
 .consejos {
-    padding-left: 40px;
+    padding-left: 60px;
     padding-top: 30px;
 }
 
 .consejos p {
     font-family: monospace;
-    padding-bottom: 0;
-    letter-spacing: 1px;
+    letter-spacing: 2.5px;
     color: var(--gris-texto);
     font-weight: bold;
+    font-size: 15px;
+    color: var(--texto-gris);
+    padding: 0;
 }
 
 .consejos h2 {
     padding-top: 0px;
     margin-top: 0;
-    color: var(--azul-fuerte);
+    color: var(--texto);
     font-size: 30px;
 }
 
 /*-------------------------------------------------*/
 
 .tarjetas {
-    padding-left: 80px;
+    padding: 0 60px 60px 60px;
+    flex-direction: column;
+}
+
+.tarjetas h3, p, a {
+    padding-left: 30px;
+}
+
+.tarjetas h3 {
+    font-size: 35px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.tarjetas a {
+    text-decoration-line: none;
+    color: var(--azul-enlace);
+    font-weight: bold;
+}
+
+.tarjetas p {
+    color: var(--texto-gris);
+    font-size: 18px;
+    padding-bottom: 15px;
+}
+
+.tarjeta-hogar, .tarjeta-salud, .tarjeta-transito {
+    position: relative;
+    border-radius: 15px;
+    padding: 20px 0 50px 20px;
+    margin-top: 30px;
+}
+
+.tarjeta-hogar {
+    background-color: var(--azul-hogar);
+}
+
+.tarjeta-salud {
+    background-color: var(--verde-salud-claro);
+}
+
+.tarjeta-transito {
+    background-color: var(--morado-transito-claro);
+}
+
+.hogar, .salud, .transito {
+    position: absolute;
+    right: 0;
+    top: 0;
+    border-radius: 20px;
+    padding: 10px 25px 10px 20%;
+    text-align: right;
+    color: white;
+    font-weight: bold;
+    top: -20px;
+}
+
+.hogar {
+    background-color: var(--morado-hogar);
+}
+
+.salud {
+    background-color: var(--verde-salud);
+}
+
+.transito {
+    background-color: var(--morado-transito);
+}
+
+/*-------------------------------------------------*/
+
+footer {
+    background-color: var(--azul-hogar);
+    padding: 30px;
+    text-align: center;
+    font-weight: bold;
+    color: var(--texto-gris);
 }
