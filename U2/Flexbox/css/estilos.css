@@ -1,0 +1,18 @@
+.flex-item {
+    width: 150px;
+    height: 80px;
+    background-color: palevioletred;
+    text-align: center;
+    color: white;
+    font-size: 32px;
+    margin: 5px;
+}
+
+.flex-container {
+    height: 500px;
+    border: 10px solid;
+    background-color: lightskyblue;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
