@@ -1,0 +1,105 @@
+:root {
+--azul-pastel: #c7d2fe;
+--lila-pastel: #e9d5ff;
+--verde-pastel: #bbf7d0;
+--rosa-pastel: #fecaca;
+--celeste-pastel: #bae6fd;
+--Morado-pastel: #ddd6fe;
+--boton-rosa: #fca5a5;
+--blanco: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    background-color: var(--azul-pastel);
+}
+
+h1 {
+    font-size: 20px;
+}
+
+ul {
+    list-style: none;
+    gap: 20px;
+}
+
+.inicio h1, ul {
+    display: flex;
+}
+
+/*------------------------------------------------*/
+
+.aprendiendo {
+    margin: 0;
+    background-color: var(--Morado-pastel);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.aprendiendo p {
+    padding-bottom: 20px;
+}
+
+/*-----------------------------------------------*/
+
+.tarjetas1 {
+    display: flex;
+    background-color: var(--celeste-pastel);
+    padding: 25px;
+    justify-content: space-around;
+}
+
+.tarjetas1 article {
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    background-color: white;
+    padding: 20px;
+}
+
+/*------------------------------------------------*/
+
+.tarjetas2 {
+    display: flex;
+    padding: 25px;
+    justify-content: space-around;
+}
+
+.tarjetas2 article {
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    background-color: var(--rosa-pastel);
+    padding: 35px 50px;
+}
+
+/*---------------------------------------------------*/
+.sobre span {
+    display: flex;
+    background-color: var(--lila-pastel);
+    border-radius: 100px;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+}
+
+.sobre {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/*----------------------------------------------------*/
+footer {
+    display: flex;
+    background-color: var(--Morado-pastel);
+}
