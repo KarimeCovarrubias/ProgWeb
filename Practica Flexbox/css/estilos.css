@@ -1,3 +1,8 @@
+/*
+    Covarrubias Osuna Dairy Karime
+    Prog. Web   10:00 - 11:00
+*/
+
 :root {
 --azul-pastel: #c7d2fe;
 --lila-pastel: #e9d5ff;
@@ -14,11 +19,13 @@ body {
     font-family: Arial;
 }
 
+/*------------------------------------------------*/
+
 header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 30px;
+    padding: 5px 30px;
     background-color: var(--azul-pastel);
 }
 
@@ -39,22 +46,27 @@ ul {
 
 .aprendiendo {
     margin: 0;
-    background-color: var(--Morado-pastel);
+    background-color: var(--lila-pastel);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
 
+.aprendiendo h2 {
+    padding-top: 50px;
+    font-size: 30px;
+}
+
 .aprendiendo p {
-    padding-bottom: 20px;
+    padding-bottom: 30px;
 }
 
 /*-----------------------------------------------*/
 
 .tarjetas1 {
     display: flex;
-    background-color: var(--celeste-pastel);
+    background-color: var(--verde-pastel);
     padding: 25px;
     justify-content: space-around;
 }
@@ -71,7 +83,7 @@ ul {
 
 .tarjetas2 {
     display: flex;
-    padding: 25px;
+    padding: 50px 0px 70px 0px;
     justify-content: space-around;
 }
 
@@ -84,22 +96,85 @@ ul {
 }
 
 /*---------------------------------------------------*/
-.sobre span {
-    display: flex;
-    background-color: var(--lila-pastel);
-    border-radius: 100px;
-    width: 200px;
-    height: 200px;
-    border-radius: 100%;
-}
 
 .sobre {
     display: flex;
-    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.sobre span {
+    display: flex;
+    background-color: var(--lila-pastel);
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    margin-left: 5%;
+}
+
+.sobre div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.sobre h3, .sobre p {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.sobre h3 {
+    font-size: 25px;
 }
 
 /*----------------------------------------------------*/
+
+.cuadros {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+.cuadro1, .cuadro2, .cuadro3, .cuadro4, .cuadro5, .cuadro6 {
+    flex-direction: row;
+    background-color: var(--celeste-pastel);
+    border-radius: 15px;
+    width: 100px;
+    height: 100px;
+}
+
+/*----------------------------------------------------*/
+
 footer {
     display: flex;
-    background-color: var(--Morado-pastel);
+    background-color: var(--azul-pastel);
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+footer h3, footer p {
+    margin: 0;
+}
+
+footer div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+footer a {
+    background-color: var(--boton-rosa);
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: black;
+}
+
+footer a:hover {
+    background-color: var(--rosa-pastel);
 }
