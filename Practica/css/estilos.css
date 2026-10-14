@@ -1,0 +1,129 @@
+:root {
+    --azul: #3c64e9;
+    --verde: #24c254;
+    --gris: #ffe9e9;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    border-top: 4px solid #24c254;
+}
+
+header img, ul {
+    margin: 0;
+}
+
+.imagen {
+    height: 50px;
+    width: 50px;
+}
+
+header ul {
+    display: flex;
+    gap: 20px;
+    color: var(--azul);
+    list-style: none;
+    font-weight: bold;
+}
+
+/*------------------------------------------------------*/
+
+.parrafo {
+    border-top: 4px solid orange;
+    display: flex;
+    justify-content: center;
+    background-color: var(--gris);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/*------------------------------------------------------*/
+
+/*------------------------------------------------------*/
+
+.contenido {
+    display: flex;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/*------------------------------------------------------*/
+
+.comenzar {
+    background-color: var(--azul);
+    color: white;
+    padding: 20px 70px 70px 30px;
+    align-self: flex-start;
+    margin-bottom: 10px;
+}
+
+.comenzar h1 {
+    margin: 0 0 20px 0;
+}
+
+.comenzar p {
+    margin: 0 0 15px 0;
+}
+
+/*------------------------------------------------------*/
+
+.tarjetas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+}
+
+.tarjeta {
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    padding: 15px 20px;
+}
+
+.tarjeta h2 {
+    margin: 5px 0 15px 0;
+}
+
+.tarjeta p {
+    margin: 0;
+}
+
+.etiqueta {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #666;
+}
+
+/*------------------------------------------------------*/
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border-top: 4px solid gray;
+}
+
+footer a {
+    background-color: var(--verde);
+    border-radius: 20px;
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+    font-weight: bold;
+}
+
+footer p {
+    display: flex;
+    align-content: center;
+    padding: 10px;
+}
