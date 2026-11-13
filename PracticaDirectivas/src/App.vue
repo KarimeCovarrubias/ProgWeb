@@ -5,24 +5,24 @@
     <form @submit.prevent="agregarLibro">
       <div class="divTitulo">
         <label for="titulo">Título: </label>
-        <input type="text" id="titulo" placeholder="Título"/>
+        <input type="text" id="titulo" placeholder="Título" v-model="libro.titulo"/>
       </div>
 
       <div class="divPrecio">
         <label for="precio">Precio: </label>
-        <input type="number" id="precio" placeholder="Precio" min="0" step="0.01"/>
+        <input type="number" id="precio" placeholder="Precio" v-model="libro.precio"/>
       </div>
 
       <div class="divCantidad">
         <label for="cantidad">Cantidad disponible: </label>
-        <input type="number" id="cantidad" placeholder="Cantidad"/>
+        <input type="number" id="cantidad" placeholder="Cantidad" v-model="libro.cantidadDisponible"/>
       </div>
 
       <div class="divEstado">
         <label>Seleccione el estado: <br /></label>
-        <input type="radio" id="estadoNuevo" value="NUEVO"/>
+        <input type="radio" id="estadoNuevo" value="NUEVO" v-model="libro.estado"/>
         <label for="estadoNuevo">NUEVO</label>
-        <input type="radio" id="estadoUsado" value="USADO"/>
+        <input type="radio" id="estadoUsado" value="USADO" v-model="libro.estado"/>
         <label for="estadoUsado">USADO</label>
       </div>
 
@@ -78,8 +78,34 @@
     estado: "NUEVO" | "USADO";
   }
 
+  const libro = ref<Libro>({
+    id: 1,
+    titulo: "",
+    precio: 0,
+    cantidadDisponible: 0,
+    estado: "NUEVO"
+  });
+
+  const libros = ref<Libro[]>([]);
+  let idSig = 1;
+
   function agregarLibro() {
-    
+    libros.value.push({
+      id: idSig,
+      titulo: libro.value.titulo,
+      precio: libro.value.precio,
+      cantidadDisponible: libro.value.cantidadDisponible,
+      estado: libro.value.estado
+    });
+    idSig++;
+
+    libro.value = {
+      id: 0,
+      titulo: "",
+      precio: 0,
+      cantidadDisponible: 0,
+      estado: "NUEVO"
+    }
   }
 </script>
 
