@@ -1,68 +1,70 @@
 <template>
+  <!-- COVARRUBIAS OSUNA DAIRU KARIME -->
+
   <div class="formulario">
     <h1>Registrar un libro</h1>
 
     <form @submit.prevent="agregarLibro">
       <div class="divTitulo">
-        <label for="titulo">Título: </label>
+        <label for="titulo"><strong> Título: </strong> </label>
         <input type="text" id="titulo" placeholder="Título" v-model="libro.titulo"/>
       </div>
 
       <div class="divPrecio">
-        <label for="precio">Precio: </label>
+        <label for="precio"><strong> Precio: </strong> </label>
         <input type="number" id="precio" placeholder="Precio" v-model="libro.precio"/>
       </div>
 
       <div class="divCantidad">
-        <label for="cantidad">Cantidad disponible: </label>
+        <label for="cantidad"><strong> Cantidad disponible: </strong></label>
         <input type="number" id="cantidad" placeholder="Cantidad" v-model="libro.cantidadDisponible"/>
       </div>
 
       <div class="divEstado">
-        <label>Seleccione el estado: <br /></label>
+        <label><strong>Seleccione el estado: </strong><br/> </label>
         <input type="radio" id="estadoNuevo" value="NUEVO" v-model="libro.estado"/>
-        <label for="estadoNuevo">NUEVO</label>
+        <label class="lblEstado" for="estadoNuevo">NUEVO</label>
         <input type="radio" id="estadoUsado" value="USADO" v-model="libro.estado"/>
-        <label for="estadoUsado">USADO</label>
+        <label class="lblEstado" for="estadoUsado">USADO</label>
       </div>
 
-      <button type="submit">Registrar libro</button>
+      <button class="registrar" type="submit">Registrar libro</button>
     </form>
   </div>
 
   <section class="listado">
     <h2>Libros registrados</h2>
-    <p>Aún no hay libros registrados.</p>
+    <p v-if="libros.length === 0">Aún no hay libros registrados.</p>
 
-    <div class="libro">
-      <p>
-        <strong></strong>
-        <span> </span>
-      </p>
-      <p>
-         disponible(s)
-      </p>
-      <p>
-        20% DESCUENTO:
-      </p>
-      <button type="button">Disminuir</button>
+    <div class="libro" v-for="index in libros" :key="index.id">
+      <p class="titulo">{{ index.titulo }}</p>
+      <p class="estadoLibro" :class="{ status: index.estado === 'NUEVO' }">{{ index.estado }}</p>
+
+      <i>{{ index.cantidadDisponible }} disponible(s)</i>
+      <strong class="precio">${{ index.precio }}</strong>
+
+      <strong class="promo" v-if="index.cantidadDisponible < 5">
+        20% DESCUENTO: ${{ (index.precio * 0.8) }}
+      </strong>
+      <button class="disminuir" type="button" @click="disminuir(index)">Disminuir</button>
     </div>
   </section>
 
   <section class="listado">
-    <h2>Libros nuevos</h2>
-    <p>No hay libros nuevos.</p>
+    <h2>Libros nuevos registrados</h2>
+    <p v-if="librosNuevos.length === 0">Aún no hay libros nuevos registrados.</p>
 
-    <div class="libro">
-      <p>
-        <strong></strong>
-        <span class="nuevo"></span>
-      </p>
-      <p>
-      </p>
-      <p>
-        20% DESCUENTO:
-      </p>
+    <div class="libro" v-for="index in librosNuevos" :key="index.id">
+      <p class="titulo">{{ index.titulo }}</p>
+      <p class="estadoLibro" :class="{ status: index.estado === 'NUEVO' }">{{ index.estado }}</p>
+
+      <i>{{ index.cantidadDisponible }} disponible(s)</i>
+      <strong class="precio">${{ index.precio }}</strong>
+
+      <strong class="promo" v-if="index.cantidadDisponible < 5">
+        20% DESCUENTO: ${{ (index.precio * 0.8) }}
+      </strong>
+      <button class="disminuir" type="button" @click="disminuir(index)">Disminuir</button>
     </div>
   </section>
 </template>
@@ -107,6 +109,16 @@
       estado: "NUEVO"
     }
   }
+
+  function disminuir(index: Libro) {
+    if (index.cantidadDisponible > 0) {
+      index.cantidadDisponible--;
+    }
+  }
+
+  const librosNuevos = computed(() =>{
+    return libros.value.filter((index) => index.estado === "NUEVO");
+  });
 </script>
 
 <style scoped>
@@ -121,8 +133,33 @@
     border-radius: 10px;
   }
 
+  .registrar {
+    border: none;
+    background-color: rgba(4, 186, 199, 0.767);
+    border-radius: 6px;
+    color: black;
+    padding: 7px 10px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .registrar:hover {
+    background-color: lightseagreen;
+  }
+
   .divTitulo, .divPrecio, .divCantidad, .divEstado {
     margin: 0;
+    padding: 10px;
+  }
+
+  .divEstado label {
+    padding-bottom: 10px;
+  }
+
+  .lblEstado {
+    padding: 10px;
+  }
+
+  .estado {
     padding: 10px;
   }
 
@@ -130,18 +167,50 @@
     padding: 10px;
   }
 
+  .listado h2 {
+    padding-bottom: 15px;
+  }
+
   .libro {
-    border: 1px solid #888;
-    border-radius: 6px;
-    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px 20px;
+    align-items: center;
+    max-width: 350px;
+    border: 1px solid darkblue;
+    border-radius: 12px;
+    padding: 15px;
     margin-bottom: 10px;
   }
 
-  .nuevo {
+  .estadoLibro, .precio {
+    justify-self: end;
+    font-weight: bold;
+  }
+
+  .promo {
+    font-size: 14px;
+  }
+
+  .disminuir {
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .status {
     color: green;
   }
 
-  .descuento {
-    color: red;
+  .disminuir {
+    border: none;
+    border-radius: 6px;
+    background-color: dodgerblue;
+    color: white;
+    padding: 7px 10px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .disminuir:hover {
+    background-color:rgb(0, 111, 202);
   }
 </style>
