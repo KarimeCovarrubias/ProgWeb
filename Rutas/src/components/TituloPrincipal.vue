@@ -1,6 +1,5 @@
 <template>
-    <h1>{{titulo}}</h1>
-    <TituloPrincipal titulo="Detalle de serie"></TituloPrincipal>
+    <h1>{{ titulo }}</h1>
 </template>
 
 <script setup lang="ts">
