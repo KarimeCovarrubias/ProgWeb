@@ -1,18 +1,18 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import UsuarioAleatorioView from '@/views/UsuarioAleatorioView.vue'
-import ListadoView from '@/views/ListadoView.vue'
+import AleatorioView from '@/views/Aleatorio.vue'
+import ListadoView from '../views/ListadoView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
       path: '/',
-      name: 'usuario-aleatorio',
-      component: UsuarioAleatorioView,
+      name: 'aleatorio',
+      component: AleatorioView,
     },
     {
       path: '/listado',
-      name: 'listado-usuarios',
+      name: 'listado',
       component: ListadoView,
     },
   ],

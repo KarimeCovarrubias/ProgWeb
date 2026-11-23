@@ -1,70 +1,39 @@
 <template>
-  <TituloPrincipal titulo="Listado de usuarios" />
+  <div>
+    <TituloPrincipal texto="Listado de usuarios" />
 
-  <p v-if="cargando" class="mensaje">Cargando usuarios...</p>
-
-  <p v-else-if="error" class="mensaje mensaje--error" role="alert">{{ error }}</p>
-
-  <div v-else class="listado">
-    <Tarjeta
-      v-for="usuario in usuarios"
-      :key="usuario.login.uuid"
-      :usuario="usuario"
-      variante="lista"
-    />
+    <div class="listaLV">
+      <Tarjeta
+        v-for="usuario in usuarios"
+        :key="usuario.email"
+        :usuario="usuario"
+        variante="lista"
+      />
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
-import Tarjeta from '@/components/Tarjeta.vue'
-import TituloPrincipal from '@/components/TituloPrincipal.vue'
-import type { RespuestaUsuarios, Usuario } from '@/interfaces/Usuario'
+  import { ref, onMounted } from 'vue'
+  import type { Usuario } from '../interfaces/Usuario'
+  import Tarjeta from '../components/Tarjeta.vue'
+  import TituloPrincipal from '../components/TituloPrincipal.vue'
 
-const usuarios = ref<Usuario[]>([])
-const cargando = ref(true)
-const error = ref('')
+  const usuarios = ref<Usuario[]>([])
 
-async function obtenerUsuarios(): Promise<void> {
-  cargando.value = true
-  error.value = ''
-
-  try {
+  onMounted(async () => {
     const res = await fetch('https://randomuser.me/api/?results=30')
-
-    if (!res.ok) {
-      throw new Error(`La API respondió con el estado ${res.status}`)
-    }
-
-    const data = (await res.json()) as RespuestaUsuarios
+    const data = await res.json()
     usuarios.value = data.results
-  } catch (e) {
-    console.error(e)
-    error.value = 'No se pudo cargar el listado de usuarios. Inténtalo de nuevo.'
-  } finally {
-    cargando.value = false
-  }
-}
-
-onMounted(() => {
-  obtenerUsuarios()
-})
+  })
 </script>
 
 <style scoped>
-.listado {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-.mensaje {
-  margin: 0;
-  text-align: center;
-}
-
-.mensaje--error {
-  color: #b42318;
-  font-weight: 600;
-}
+  .listaLV {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px 40px 20px;
+  }
 </style>
